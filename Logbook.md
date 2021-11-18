@@ -27,6 +27,8 @@ For tomorrow:
 
 * Use the my own data in the barchart
 
+## Week 2
+
 ### Monday 15 november
 
 Done today:
